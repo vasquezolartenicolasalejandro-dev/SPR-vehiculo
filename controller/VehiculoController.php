@@ -8,6 +8,7 @@
 
 namespace App\Controller;
 
+use App\Model\Vehiculo;
 use App\Model\Auto;
 use App\Model\Moto;
 use App\View\VistaVehiculo;
@@ -23,7 +24,7 @@ class VehiculoController {
      * @param VistaVehiculo $vista
      */
 
-    public function_construct(VistaVehiculo $Vista) {
+    public function __construct(VistaVehiculo $vista) {
         $this->vista=$vista;
     }
 
