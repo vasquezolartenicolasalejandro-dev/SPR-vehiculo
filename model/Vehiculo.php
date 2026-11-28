@@ -1,5 +1,7 @@
 <?php
 
+namespace App\Model;
+
 class Vehiculo {
     private $marca;
     private $tipo;

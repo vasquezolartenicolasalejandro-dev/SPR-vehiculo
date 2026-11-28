@@ -1,6 +1,8 @@
 <?php
 
-require_once _DIR_ . '/Vehiculo.php';
+// require_once _DIR_ . '/Vehiculo.php'; 
+
+namespace App\Model;
 
 class Auto extends Vehiculo {
     private $numeroPuertas;

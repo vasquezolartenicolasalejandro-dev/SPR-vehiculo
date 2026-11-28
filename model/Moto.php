@@ -1,7 +1,8 @@
 <?php
 
-require_once __DIR__ . '/Vehiculo.php';
+// require_once __DIR__ . '/Vehiculo.php';
 
+namespace App\Model;
 class Moto extends Vehiculo {
     private $cilindrada;
 

@@ -2,13 +2,19 @@
 
 // importancia de modelos
 
-require_once __DIR__."/../model/Vehiculo.php";
-require_once __DIR__."/../model/Auto.php";
-require_once __DIR__."/model/Moto.php";
+//require_once __DIR__."/../model/Vehiculo.php";
+//require_once __DIR__."/../model/Auto.php";
+//require_once __DIR__."/../model/Moto.php";
+
+namespace App\Controller;
+
+use App\Model\Auto;
+use App\Model\Moto;
+use App\View\VistaVehiculo;
 
 // importancio de vista
 
-require_once __DIR__."/../model/Moto.php";
+//require_once __DIR__."/../view/VistaVehiculo.php";
 
 
 class VehiculoController {

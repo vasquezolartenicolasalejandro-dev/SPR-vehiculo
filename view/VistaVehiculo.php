@@ -1,6 +1,8 @@
 <?php
 
 class VistaVehiculo {
+
+namespace App\View;
     /**
      * @parem Vehiculo $vehiculo
      */
